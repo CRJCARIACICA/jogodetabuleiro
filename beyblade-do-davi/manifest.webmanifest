@@ -1,0 +1,1 @@
+{"name": "Beyblade do Davi", "short_name": "Beyblade Davi", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#060917", "theme_color": "#060917", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
